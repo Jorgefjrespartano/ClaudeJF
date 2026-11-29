@@ -270,8 +270,8 @@ def living_bg(name='bg_living'):
     sofa = plastic((0.06, 0.2, 0.45), 0.4)
     brick(-6, 0, 0, 12, 4, sofa, h=1.6, studs=False)       # assento
     brick(-6, -0.5, 0, 12, 1, sofa, h=3.6, studs=True)     # encosto (perto da câmera)
-    brick(-7, -0.5, 0, 1, 4.5, sofa, h=2.6, studs=True)    # braços
-    brick(6, -0.5, 0, 1, 4.5, sofa, h=2.6, studs=True)
+    brick(-7, -0.5, 0, 1, 5, sofa, h=2.6, studs=True)    # braços
+    brick(6, -0.5, 0, 1, 5, sofa, h=2.6, studs=True)
     # responsável (maior) e adolescente (capuz), de costas
     minifig('adulto', torso=(0.25, 0.32, 0.42), legs=(0.03, 0.05, 0.1), hair=(0.05, 0.03, 0.02), back=True, shirt=None, tie=None, arm_r=10, loc=(-1.7, 1.6, 1.0), rot_z=180 - 10, scale=1.08)
     minifig('teen', torso=(0.1, 0.3, 0.62), legs=(0.02, 0.05, 0.12), hood=(0.1, 0.3, 0.62), back=True, shirt=None, tie=None, arm_l=15, loc=(1.6, 1.6, 1.0), rot_z=180 + 10, scale=0.94)
