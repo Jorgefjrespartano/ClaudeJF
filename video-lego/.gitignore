@@ -1,2 +1,7 @@
 renders/
 __pycache__/
+node_modules
+out/
+public/voice/
+public/music.wav
+.env*

@@ -14,6 +14,7 @@ STUD_R, STUD_H = 0.3, 0.17  # proporções de um pino (unidade = 1 módulo)
 
 def reset():
     bpy.ops.wm.read_factory_settings(use_empty=True)
+    _mats.clear()  # os materiais antigos somem ao reiniciar a cena
     sc = bpy.context.scene
     sc.render.engine = 'CYCLES'
     sc.cycles.device = 'CPU'
