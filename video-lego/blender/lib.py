@@ -266,6 +266,10 @@ def minifig(name, torso=SUIT, legs=SUIT, hair=HAIR, skin=SKIN, shirt=SHIRT, tie=
     if hood:
         hd = sphere((0, 0.05, 3.55), 0.62, plastic(hood, 0.45), scale=(1, 1, 0.95))
         parts.append(hd)
+    elif hair and back:
+        # visto de costas: o cabelo cobre toda a nuca
+        hr = sphere((0, 0.1, 3.5), 0.56, plastic(hair, 0.4), scale=(1, 1, 0.92))
+        parts.append(hr)
     elif hair:
         hr = sphere((0, 0.04, 3.62), 0.53, plastic(hair, 0.4), scale=(1, 1, 0.72))
         parts.append(hr)

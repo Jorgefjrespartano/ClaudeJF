@@ -392,7 +392,7 @@ export const S8: React.FC<P> = ({sc}) => {
         <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(5,15,30,.65) 0%, rgba(5,15,30,0) 35%, rgba(5,15,30,0) 62%, rgba(5,15,30,.65) 100%)'}} />
       </AbsoluteFill>
       {/* coração brilhando entre os dois */}
-      <Sprite name="heart" x={CX - 70} y={720} w={140} at={6} amp={10} tilt={4} glow={0.6 + 0.6 * ease(f, conv, conv + 14)} />
+      <Sprite name="heart" x={370} y={720} w={150} at={6} amp={10} tilt={4} glow={0.6 + 0.6 * ease(f, conv, conv + 14)} />
       <div style={{opacity: win(f, diag - 4, ligue - 2)}}><Headline at={diag - 4} size={64}>NÃO É <span style={{color: C.amber}}>DIAGNÓSTICO</span></Headline></div>
       <div style={{position: 'absolute', left: SAFE.left + 20, width: SAFE.right - SAFE.left - 40, top: 290, opacity: Math.min(1, cvv * 1.5), transform: `translateY(${(1 - cvv) * 30}px)`}}>
         <div style={{background: C.white, borderRadius: 28, padding: '24px 30px', textAlign: 'center', fontFamily: FONT, boxShadow: '0 24px 60px rgba(0,0,0,.5)', borderBottom: `10px solid ${C.amber}`}}>

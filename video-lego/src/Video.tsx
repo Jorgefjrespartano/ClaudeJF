@@ -77,7 +77,7 @@ const Backdrop: React.FC = () => {
 const Seal: React.FC = () => (
   // canto superior esquerdo, logo abaixo da faixa de 250 px que o Reels cobre
   <div style={{position: 'absolute', left: 36, top: 258, fontFamily: FONT, fontSize: 20, fontWeight: 700, color: 'rgba(255,255,255,.78)', background: 'rgba(5,15,30,.45)', border: '1px solid rgba(124,196,242,.35)', borderRadius: 8, padding: '6px 12px'}}>
-    Animação e narração com voz clonada por IA
+    Animação 3D e narração com voz gerada por IA
   </div>
 );
 

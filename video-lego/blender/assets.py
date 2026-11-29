@@ -269,20 +269,22 @@ def living_bg(name='bg_living'):
     # sofá (de costas para a câmera)
     sofa = plastic((0.06, 0.2, 0.45), 0.4)
     brick(-6, 0, 0, 12, 4, sofa, h=1.6, studs=False)       # assento
-    brick(-6, -0.5, 0, 12, 1, sofa, h=3.6, studs=True)     # encosto (perto da câmera)
+    brick(-6, -0.5, 0, 12, 1, sofa, h=2.2, studs=True)     # encosto baixo (perto da câmera)
     brick(-7, -0.5, 0, 1, 5, sofa, h=2.6, studs=True)    # braços
     brick(6, -0.5, 0, 1, 5, sofa, h=2.6, studs=True)
     # responsável (maior) e adolescente (capuz), de costas
     minifig('adulto', torso=(0.25, 0.32, 0.42), legs=(0.03, 0.05, 0.1), hair=(0.05, 0.03, 0.02), back=True, shirt=None, tie=None, arm_r=10, loc=(-1.7, 1.6, 1.0), rot_z=180 - 10, scale=1.08)
     minifig('teen', torso=(0.1, 0.3, 0.62), legs=(0.02, 0.05, 0.12), hood=(0.1, 0.3, 0.62), back=True, shirt=None, tie=None, arm_l=15, loc=(1.6, 1.6, 1.0), rot_z=180 + 10, scale=0.94)
     # luminária com luz quente
-    cyl((7.8, 4, 3.5), 0.15, 7, plastic((0.6, 0.6, 0.62), 0.3))
-    bpy.ops.mesh.primitive_cone_add(radius1=1.3, radius2=0.7, depth=1.4, location=(7.8, 4, 7.4))
-    shade = bpy.context.object; shade.data.materials.append(plastic((1.0, 0.75, 0.4), 0.5, emit=4.0))
-    bpy.ops.object.light_add(type='POINT', location=(7.6, 3.6, 6.8)); bpy.context.object.data.energy = 1800; bpy.context.object.data.color = (1.0, 0.7, 0.4); bpy.context.object.data.shadow_soft_size = 1.2
-    area_light((0, -10, 9), 500, 8, (1.0, 0.85, 0.7), target=(0, 2, 3))
+    cyl((5.6, 4, 3.2), 0.15, 6.4, plastic((0.6, 0.6, 0.62), 0.3))
+    brick(4.6, 3, 0, 2, 2, plastic((0.6, 0.6, 0.62), 0.3), h=0.4)
+    bpy.ops.mesh.primitive_cone_add(radius1=1.2, radius2=0.65, depth=1.3, location=(5.6, 4, 6.8))
+    shade = bpy.context.object; shade.data.materials.append(plastic((1.0, 0.75, 0.4), 0.5, emit=6.0))
+    bpy.ops.object.light_add(type='POINT', location=(5.4, 3.4, 6.2)); bpy.context.object.data.energy = 3500; bpy.context.object.data.color = (1.0, 0.68, 0.38); bpy.context.object.data.shadow_soft_size = 1.2
+    area_light((0, -10, 9), 900, 8, (1.0, 0.82, 0.65), target=(0, 2, 3))
     area_light((-8, 4, 6), 300, 6, (0.6, 0.75, 1.0), target=(0, 2, 3))
-    camera((0, -19, 6.0), (0, 2, 3.6), lens=50, dof=3.0)
+    area_light((0, 8, 7), 600, 6, (1.0, 0.7, 0.4), target=(0, 1.6, 3.5))  # contorno quente nos bonecos
+    camera((0.6, -17, 5.0), (0.8, 2, 3.3), lens=40, dof=3.5)
     render(out(name), 1080, 1920, transparent=False, samples=48)
 
 
