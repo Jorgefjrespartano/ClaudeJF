@@ -14,7 +14,7 @@ export const INSTAGRAM_URL = `https://www.instagram.com/${INSTAGRAM_HANDLE}/`;
  * ele é incluído na mensagem de compartilhamento.
  * Ex.: 'https://recupereja.com.br' ou o link da Play Store.
  */
-export const APP_PUBLIC_URL = '';
+export const APP_PUBLIC_URL = 'https://recupere-ja.vercel.app';
 
 export const CARTILHA_SITE = { display: 'recupereminhaconta.com.br', url: 'https://recupereminhaconta.com.br' };
 
