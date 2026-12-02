@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "Recupere Já",
+    "slug": "recupere-ja",
+    "scheme": "recupereja",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "description": "Recupere Já – Delegado Jorge Figueiredo. Guia gratuito, passo a passo, para recuperar contas invadidas ou perdidas (Google, Outlook, Apple, Facebook, Instagram e WhatsApp), baseado na cartilha 'Recupere Minha Conta'.",
+    "primaryColor": "#0B2E4F",
+    "backgroundColor": "#0B2E4F",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B2E4F"
+    },
+    "ios": {
+      "bundleIdentifier": "br.com.delegadojorgefigueiredo.recupereja",
+      "buildNumber": "1",
+      "supportsTablet": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "LSApplicationQueriesSchemes": [
+          "instagram"
+        ]
+      }
+    },
+    "android": {
+      "package": "br.com.delegadojorgefigueiredo.recupereja",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#0B2E4F",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [],
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single",
+      "bundler": "metro",
+      "name": "Recupere Já",
+      "shortName": "Recupere Já",
+      "lang": "pt-BR",
+      "themeColor": "#0B2E4F",
+      "backgroundColor": "#0B2E4F"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sharing",
+      "expo-font",
+      [
+        "expo-system-ui"
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
